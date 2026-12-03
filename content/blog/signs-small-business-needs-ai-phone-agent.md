@@ -154,5 +154,3 @@ A good setup includes a clear hand-off, so the agent can transfer the call or al
 ### Talk to TechVerge Solution
 
 TechVerge Solution builds custom AI voice agents and automation for small businesses in the US, UK and UAE, designed to cut manual work and catch more leads. If two or more of the signs above sound familiar, [book a free consultation](https://www.techvergesolution.com/) and we will map out where an AI phone agent would help most.
-
-##

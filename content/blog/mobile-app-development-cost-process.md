@@ -188,10 +188,6 @@ An app makes sense if people will use your service often, if you need push notif
 
 A successful app starts with a clear goal, a focused first version and a team that tests thoroughly. Plan the budget for the build and for the years after launch, and let real users guide what you add next.
 
-At TechVerge Solution we design, build and test custom mobile apps, websites and business software. If you have an app idea and want a realistic estimate, [link: contact page] get in touch with our team and tell us what the app should do. You can also read our guide to [link: custom website development post] custom website development.
+At TechVerge Solution we design, build and test custom mobile apps, websites and business software. If you have an app idea and want a realistic estimate, [get in touch](/contact) with our team and tell us what the app should do. You can also read our guide to [custom website development](/services/custom-website-development).
 
 ![Mobile app development cost guide for 2026 featuring a smartphone app, laptop with coding interface, development planning checklist, estimated costs, and six stages of the app development process.](https://cdn.sanity.io/images/xo7s2xmj/production/02754d4c9ed4936712619c882ed5a7b015b3d4e0-1672x941.png?w=1200&q=85 "Explore mobile app development costs in 2026, from $15,000 to $300,000+. Learn about development timelines, planning, design, coding, testing, launch, and maintenance.")
-
-## 
-
-##
